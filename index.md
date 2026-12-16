@@ -305,7 +305,7 @@ I am open to supervising Bachelor’s, Master’s, and Ph.D. students interested
   // Data for charts
   const studentsData = {
     levels: ['B.Sc.', 'M.Sc.', 'Ph.D.'],
-    studentsByLevel: [16, 24, 4],
+    studentsByLevel: [16, 29, 4],
     papersByLevel: [4, 15, 10],
   };
   // Number of students per level chart
