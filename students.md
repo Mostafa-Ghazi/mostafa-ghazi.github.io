@@ -12,23 +12,41 @@ permalink: /students/
   Project title: Predicting risk of surgery, tumor growth, and endocrine failure using AI  
 
 - **Elif Ecem Akbaba** (Ph.D., Istanbul Technical University, 2026–)  
-  Project title: Vision foundation model adaptation for medical imaging  
+  Project title: Efficient vision foundation model adaptation for medical imaging  
+
+- **Guillermo Andrés Martínez Salazar** (M.Sc., University of Copenhagen, 2027–)  
+  Project title: Explainable deep generative models for MRI quality enhancement  
+
+- **Julian Barragan Gutierrez** (M.Sc., University of Copenhagen, 2027–)  
+  Project title: Mitigating loss of plasticity in vision transformer models  
+
+- **Leo Pascal van Halteren** (M.Sc., University of Copenhagen, 2026–)  
+  Project title: An active learning framework for fine-grained image classification using vision-language models  
+
+- **Timotej Branisa** (M.Sc., University of Copenhagen, 2026–)  
+  Project title: A cross-domain deep active learning framework for image classification  
+
+- **Tobias Hoffmann Pedersen** (M.Sc., University of Copenhagen, 2026–)  
+  Project title: Learning multiview foundation models for mammography  
+
+- **Tarik Yorulmaz** (M.Sc., University of Copenhagen, 2026–)  
+  Project title: A cold-start active learning framework for 3D medical image segmentation  
 
 - **Simon Winther Albertsen** (M.Sc., University of Copenhagen, 2026–)  
-  Project title: Explainable diffusion models for medical imaging  
+  Project title: Fast and efficient generative models for 3D medical image synthesis  
   [Paper 1](https://doi.org/10.48550/arXiv.2609.29591)  
 
 - **Hjalte Svaneborg Bjørnstrup** (M.Sc., University of Copenhagen, 2026–)  
-  Project title: Fast and efficient diffusion Models for medical imaging  
+  Project title: Fast and efficient generative models for image synthesis  
 
 - **Said Djafar Said** (M.Sc., University of Copenhagen, 2026–)  
-  Project title: Efficient vision foundation model training in the frequency domain  
+  Project title: Medical concept discovery and learning in vision foundation models  
 
 - **Andrea Zeuthen Heidam** (M.Sc., University of Copenhagen, 2026–)  
-  Project title: Cross-model concept alignment in medical foundation models  
+  Project title: Semantic steering in medical vision language models  
   
 - **Julia Anna Mielcarz** (M.Sc., University of Copenhagen, 2026–)  
-  Project title: On the representation analysis of medical foundation models  
+  Project title: On the robustness of medical imaging foundation model representations  
   [Paper 1](https://doi.org/10.48550/arXiv.2608.06613)  
   
 - **Aida Moafi** (Ph.D., University of Leicester, 2024–2026)  
@@ -36,7 +54,7 @@ permalink: /students/
   [Paper 1](https://doi.org/10.1007/978-3-032-05169-1_51) • [Paper 2](https://www.frontiersin.org/books/Medical_Image_Understanding_and_Analysis_MIUA_2025/13790) • [Paper 3](https://doi.org/10.1093/ehjdh/ztaf143.048) • [Paper 4](https://doi.org/10.1016/j.jocmr.2026.102720)  
   
 - **Danial Moafi** (M.Sc., University of Siena, 2025–2026)  
-  Project title: Interactive active learning for enhanced medical image segmentation  
+  Project title: Interactive learning for enhanced medical image segmentation  
 
 - **Thomas Nielsen** (B.Sc., University of Copenhagen, 2026)  
   Project title: Efficient deep learning for pose estimation, object detection, and tracking in hammer throw performance analysis  
@@ -62,10 +80,6 @@ permalink: /students/
 
 - **Anders Hoeck** (B.Sc., University of Copenhagen, 2025)  
   Project title: High-quality image generation using frequency denoising diffusion models  
-
-- **Andrea Zeuthen Heidam** (M.Sc., University of Copenhagen, 2025)  
-  Project title: A machine learning framework for predictive modeling of cardiovascular disease  
-  [Code 1](https://github.com/andreazheidam/Predictive-Modelling-in-Cardiology)  
 
 - **Manuela Del Castillo Suero** (M.Sc., University of Copenhagen, 2025)  
   Project title: Deep learning-based pituitary gland/adenoma segmentation using brain MRIs  
